@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-11-28T08:04:37-05:00",
+  "last_updated": "2026-11-28T21:02:10-05:00",
   "scores": [
+    {
+      "date": "2026-02-07",
+      "negative_count": 202,
+      "positive_count": 74,
+      "neutral_count": 1130,
+      "negative_score": 14,
+      "engagement_weighted_negative": 20.7,
+      "total_matching_posts": null,
+      "unique_negative_accounts": 180,
+      "unique_accounts": 1104,
+      "negative_accounts_score": 16,
+      "top_account_negative_posts": 4,
+      "full_capture": true,
+      "classified_posts": 1406,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1537 matching posts paged (119 pages, recency, 25/page) until no next_token; 1406 classified after dropping 131 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Feb 7 to 05:00Z Feb 8, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:04:38Z, 09:00:00-09:14:55Z, 12:00:00-12:05:08Z, 14:00:00-14:18:17Z, 15:00:00-15:04:19Z, 17:00:00-17:01:37Z, 18:00:00-18:03:46Z, 20:00:00-20:02:23Z, 22:00:00-22:01:31Z, 04:00:00-04:02:50Z); none returned further posts. run33-34 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~119 X reads. EXTREMELY BUSY day driven by Mariana Trench 4M BTC joke post, HIMS fraud/FDA fight and Epstein-call insinuations. Every post labelled by reading (keywords only flagged candidates)."
+    },
     {
       "date": "2026-02-08",
       "negative_count": 140,
