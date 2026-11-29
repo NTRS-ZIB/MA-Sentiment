@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T21:02:10-05:00",
+  "last_updated": "2026-11-29T08:05:33-05:00",
   "scores": [
     {
       "date": "2026-02-07",
@@ -4998,6 +4998,23 @@
       "classified_posts": 321,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 333 matching posts paged (15 pages, recency, 25/page) until no next_token; 321 classified after dropping 12 spam/dup; X counts reports 334 for the day, +1 vs paged (0%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); paged in one recency pass (05:00Z Nov 27 to 05:00Z Nov 28, EST) with one query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token; 12 spam/duplicate/AI-bot replies dropped; X count 334 (gap +1 vs 333 paged). Busy day driven by Opendoor ATM filing and Mike's deleted-posts / IREN bodyguard-job threads. ~16 X reads. Every post labelled by reading (keywords only flagged candidates)."
+    },
+    {
+      "date": "2026-11-28",
+      "negative_count": 52,
+      "positive_count": 7,
+      "neutral_count": 72,
+      "negative_score": 40,
+      "engagement_weighted_negative": 26.3,
+      "total_matching_posts": 152,
+      "unique_negative_accounts": 35,
+      "unique_accounts": 84,
+      "negative_accounts_score": 42,
+      "top_account_negative_posts": 9,
+      "full_capture": true,
+      "classified_posts": 131,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 136 matching posts paged (8 pages, recency, 25/page) until no next_token; 131 classified after dropping 5 spam/dup; X counts reports 152 for the day, +16 vs paged (11%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); paged in one recency pass (05:00Z Nov 28 to 05:00Z Nov 29, EST) with one query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token; 5 spam/duplicate/AI-bot replies dropped; X count 152 (gap +16 vs 136 paged, about 10%, cause not verified). Quiet holiday-weekend day driven by Opendoor ATM filing replies and Mike's deleted-posts / IREN board threads. ~10 X reads. Every post labelled by reading (keywords only flagged candidates)."
     }
   ]
 }
