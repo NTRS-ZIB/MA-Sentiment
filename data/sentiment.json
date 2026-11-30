@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-11-29T08:05:33-05:00",
+  "last_updated": "2026-11-29T20:57:27-05:00",
   "scores": [
+    {
+      "date": "2026-02-06",
+      "negative_count": 265,
+      "positive_count": 129,
+      "neutral_count": 1152,
+      "negative_score": 17,
+      "engagement_weighted_negative": 25.4,
+      "total_matching_posts": null,
+      "unique_negative_accounts": 202,
+      "unique_accounts": 1048,
+      "negative_accounts_score": 19,
+      "top_account_negative_posts": 32,
+      "full_capture": true,
+      "classified_posts": 1546,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1725 matching posts paged (121 pages, recency, 25/page) until no next_token; 1546 classified after dropping 179 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Feb 6 to 05:00Z Feb 7, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:01:42Z, 09:00:00-09:01:07Z, 12:00:00-12:04:53Z, 13:00:00-13:01:07Z, 19:00:00-19:02:12Z, 20:00:00-20:02:11Z, 21:00:00-21:04:17Z, 22:00:00-22:04:21Z, 02:00:00-02:01:48Z, 03:00:00-03:05:53Z, 04:00:00-04:05:32Z); none returned further posts. run34-35 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~121 X reads. VERY BUSY day driven by the BTC rebound from the $60k flush and the ASST 1:20 reverse split (deleted-tweet/fraud/prison pile-ons alongside defenders), plus Mike's HIMS call after the FDA compounding crackdown. Every post labelled by reading (keywords only flagged candidates)."
+    },
     {
       "date": "2026-02-07",
       "negative_count": 202,
