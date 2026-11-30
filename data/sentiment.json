@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T20:57:27-05:00",
+  "last_updated": "2026-11-30T08:01:29-05:00",
   "scores": [
     {
       "date": "2026-02-06",
@@ -5032,6 +5032,23 @@
       "classified_posts": 131,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 136 matching posts paged (8 pages, recency, 25/page) until no next_token; 131 classified after dropping 5 spam/dup; X counts reports 152 for the day, +16 vs paged (11%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); paged in one recency pass (05:00Z Nov 28 to 05:00Z Nov 29, EST) with one query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token; 5 spam/duplicate/AI-bot replies dropped; X count 152 (gap +16 vs 136 paged, about 10%, cause not verified). Quiet holiday-weekend day driven by Opendoor ATM filing replies and Mike's deleted-posts / IREN board threads. ~10 X reads. Every post labelled by reading (keywords only flagged candidates)."
+    },
+    {
+      "date": "2026-11-29",
+      "negative_count": 58,
+      "positive_count": 5,
+      "neutral_count": 58,
+      "negative_score": 48,
+      "engagement_weighted_negative": 55.1,
+      "total_matching_posts": 123,
+      "unique_negative_accounts": 33,
+      "unique_accounts": 73,
+      "negative_accounts_score": 45,
+      "top_account_negative_posts": 12,
+      "full_capture": true,
+      "classified_posts": 121,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 123 matching posts paged (6 pages, recency, 25/page) until no next_token; 121 classified after dropping 2 spam/dup; matches X counts (123)"
     }
   ]
 }
