@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-11-30T08:01:29-05:00",
+  "last_updated": "2026-11-30T21:00:03-05:00",
   "scores": [
+    {
+      "date": "2026-02-05",
+      "negative_count": 906,
+      "positive_count": 266,
+      "neutral_count": 1868,
+      "negative_score": 30,
+      "engagement_weighted_negative": 45.6,
+      "total_matching_posts": null,
+      "unique_negative_accounts": 658,
+      "unique_accounts": 2082,
+      "negative_accounts_score": 32,
+      "top_account_negative_posts": 81,
+      "full_capture": true,
+      "classified_posts": 3040,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 3083 matching posts paged (185 pages, recency, 25/page) until no next_token; 3040 classified after dropping 43 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Feb 5 to 05:00Z Feb 6, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (12:00:00-12:01:15Z, 00:00:00-00:01:01Z, 04:00:00-04:01:17Z); none returned further posts. run35-36 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~185 X reads. Extremely busy day (3,040 classified): BTC sliding toward $60k, IREN earnings miss after hours, ASST paper-trade/deleted-posts fraud pile-on, prison and height insults, plus Mike poll replies. Every post labelled by reading (keywords only flagged candidates)."
+    },
     {
       "date": "2026-02-06",
       "negative_count": 265,
