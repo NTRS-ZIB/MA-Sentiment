@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:00:03-05:00",
+  "last_updated": "2026-12-01T08:00:57-05:00",
   "scores": [
     {
       "date": "2026-02-05",
@@ -5066,6 +5066,23 @@
       "classified_posts": 121,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 123 matching posts paged (6 pages, recency, 25/page) until no next_token; 121 classified after dropping 2 spam/dup; matches X counts (123)"
+    },
+    {
+      "date": "2026-11-30",
+      "negative_count": 22,
+      "positive_count": 1,
+      "neutral_count": 64,
+      "negative_score": 25,
+      "engagement_weighted_negative": 27.6,
+      "total_matching_posts": 94,
+      "unique_negative_accounts": 22,
+      "unique_accounts": 66,
+      "negative_accounts_score": 33,
+      "top_account_negative_posts": 1,
+      "full_capture": true,
+      "classified_posts": 87,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 87 matching posts paged (5 pages, recency, 25/page) until no next_token; 87 classified; X counts reports 94 for the day, +7 vs paged (7%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified)"
     }
   ]
 }
