@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:00:57-05:00",
+  "last_updated": "2026-12-02T08:04:22-05:00",
   "scores": [
     {
       "date": "2026-02-05",
@@ -866,7 +866,7 @@
       "full_capture": true,
       "classified_posts": 366,
       "partial_day": false,
-      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 369 matching posts paged (44 pages, recency, 25/page) until no next_token; 366 classified after dropping 1 spam/dup; no X count available (outside 7-day counts window); run13 full capture: 369 posts across 44 pages (4 original windows plus resplit remainder windows); proactive -from spam exclusions (Imikealfreq, lnmikealfred/sanjay, dixieoneshot007, pabloskif, TheLongInnstor, DrejerServices, IMikealfreog) plus -from:796719216 (mikealfred_b telegram impersonator discovered flooding Mar 29 evening, applied here proactively); no extra in-window floods; afternoon 16:00-22:00Z stalled on empty next_token pages after oldest 18:20:08Z \u2014 narrowed that window end to 18:20:09Z then resplit remaining range into 16:00-17:10 and 17:10-18:20:08 (recovered 41 posts in 16:00-17:10); 17:10-18:20:08 needed further resplits/narrowing (17:10-17:42 recovered 16; 17:42-18:20:08 then 17:42-17:58 / 17:58-18:13:43) and recovered more isolated posts (including 18:13:43 and 18:04:45/18:00:38); narrowed the 17:58 window end to 18:00:39Z after empty token and terminated with empty no-token; high-typical vs usual 200-375; read-labelled in run13."
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 369 matching posts paged (44 pages, recency, 25/page) until no next_token; 366 classified after dropping 1 spam/dup; no X count available (outside 7-day counts window); run13 full capture: 369 posts across 44 pages (4 original windows plus resplit remainder windows); proactive -from spam exclusions (Imikealfreq, lnmikealfred/sanjay, dixieoneshot007, pabloskif, TheLongInnstor, DrejerServices, IMikealfreog) plus -from:796719216 (mikealfred_b telegram impersonator discovered flooding Mar 29 evening, applied here proactively); no extra in-window floods; afternoon 16:00-22:00Z stalled on empty next_token pages after oldest 18:20:08Z — narrowed that window end to 18:20:09Z then resplit remaining range into 16:00-17:10 and 17:10-18:20:08 (recovered 41 posts in 16:00-17:10); 17:10-18:20:08 needed further resplits/narrowing (17:10-17:42 recovered 16; 17:42-18:20:08 then 17:42-17:58 / 17:58-18:13:43) and recovered more isolated posts (including 18:13:43 and 18:04:45/18:00:38); narrowed the 17:58 window end to 18:00:39Z after empty token and terminated with empty no-token; high-typical vs usual 200-375; read-labelled in run13."
     },
     {
       "date": "2026-03-28",
@@ -900,7 +900,7 @@
       "full_capture": true,
       "classified_posts": 915,
       "partial_day": false,
-      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 949 matching posts paged (63 pages, recency, 25/page) until no next_token; 915 classified after dropping 34 spam/dup; no X count available (outside 7-day counts window); run13 full capture: 949 posts across 63 pages (4 windows); proactive -from spam exclusions (Imikealfreq, lnmikealfred/sanjay, dixieoneshot007, pabloskif, TheLongInnstor, DrejerServices, IMikealfreog); evening w3 flooded by telegram impersonator mikealfred_b (796719216, 'Visit my profile I highly recommend you to join my first private Telegram group') at 24 of 25 on one page \u2014 added -from:796719216 for the remainder of that window and narrowed its end to 2026-03-30T03:05:20Z (1s after oldest post on the flood page); no other stalls; BUSY vs usual 200-375 (overnight window alone took 32 pages); read-labelled in run13."
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 949 matching posts paged (63 pages, recency, 25/page) until no next_token; 915 classified after dropping 34 spam/dup; no X count available (outside 7-day counts window); run13 full capture: 949 posts across 63 pages (4 windows); proactive -from spam exclusions (Imikealfreq, lnmikealfred/sanjay, dixieoneshot007, pabloskif, TheLongInnstor, DrejerServices, IMikealfreog); evening w3 flooded by telegram impersonator mikealfred_b (796719216, 'Visit my profile I highly recommend you to join my first private Telegram group') at 24 of 25 on one page — added -from:796719216 for the remainder of that window and narrowed its end to 2026-03-30T03:05:20Z (1s after oldest post on the flood page); no other stalls; BUSY vs usual 200-375 (overnight window alone took 32 pages); read-labelled in run13."
     },
     {
       "date": "2026-03-30",
@@ -917,7 +917,7 @@
       "full_capture": true,
       "classified_posts": 236,
       "partial_day": false,
-      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 238 matching posts paged (48 pages, recency, 25/page) until no next_token; 236 classified; no X count available (outside 7-day counts window); run13 full capture: 238 paged posts across 48 pages (4 original windows plus resplit remainder windows); proactive -from spam exclusions (Imikealfreq, lnmikealfred/sanjay, dixieoneshot007, pabloskif, TheLongInnstor, DrejerServices, IMikealfreog); no extra in-run -from; morning 10:00-16:00Z stalled on empty next_token pages after oldest 13:51:07Z \u2014 narrowed that window end to 13:51:08Z then resplit remaining range into 10:00-12:00 and 12:00-13:51:07 (recovered 16 posts in 10:00-12:00 and later 5 in 12:00-13:00); 13:00-13:51:07 needed further resplits/narrowing (13:00-13:25, 13:25-13:51:07, then 13:25-13:30 / 13:30-13:33:59) and recovered a few more isolated posts; 13:25-13:30Z produced only empty pages before a terminal no-token empty (possible thin/unretrievable sliver); typical/light vs usual 200-375; read-labelled in run13."
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 238 matching posts paged (48 pages, recency, 25/page) until no next_token; 236 classified; no X count available (outside 7-day counts window); run13 full capture: 238 paged posts across 48 pages (4 original windows plus resplit remainder windows); proactive -from spam exclusions (Imikealfreq, lnmikealfred/sanjay, dixieoneshot007, pabloskif, TheLongInnstor, DrejerServices, IMikealfreog); no extra in-run -from; morning 10:00-16:00Z stalled on empty next_token pages after oldest 13:51:07Z — narrowed that window end to 13:51:08Z then resplit remaining range into 10:00-12:00 and 12:00-13:51:07 (recovered 16 posts in 10:00-12:00 and later 5 in 12:00-13:00); 13:00-13:51:07 needed further resplits/narrowing (13:00-13:25, 13:25-13:51:07, then 13:25-13:30 / 13:30-13:33:59) and recovered a few more isolated posts; 13:25-13:30Z produced only empty pages before a terminal no-token empty (possible thin/unretrievable sliver); typical/light vs usual 200-375; read-labelled in run13."
     },
     {
       "date": "2026-03-31",
@@ -1053,7 +1053,7 @@
       "full_capture": true,
       "classified_posts": 1735,
       "partial_day": false,
-      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1774 matching posts paged (84 pages, recency, 25/page) until no next_token; 1735 classified after dropping 39 spam/dup; no X count available (outside 7-day counts window); run12 full capture: 1774 posts across 84 pages (4 windows); proactive -from spam exclusions; midday 19p / afternoon 22p / evening 37p (heavy); w3 next_token invalidated after p22 ~23:08Z \u2014 narrowed end to 2026-04-07T23:08:19Z and resumed."
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1774 matching posts paged (84 pages, recency, 25/page) until no next_token; 1735 classified after dropping 39 spam/dup; no X count available (outside 7-day counts window); run12 full capture: 1774 posts across 84 pages (4 windows); proactive -from spam exclusions; midday 19p / afternoon 22p / evening 37p (heavy); w3 next_token invalidated after p22 ~23:08Z — narrowed end to 2026-04-07T23:08:19Z and resumed."
     },
     {
       "date": "2026-04-08",
@@ -5083,6 +5083,23 @@
       "classified_posts": 87,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 87 matching posts paged (5 pages, recency, 25/page) until no next_token; 87 classified; X counts reports 94 for the day, +7 vs paged (7%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified)"
+    },
+    {
+      "date": "2026-12-01",
+      "negative_count": 14,
+      "positive_count": 4,
+      "neutral_count": 27,
+      "negative_score": 31,
+      "engagement_weighted_negative": 40.8,
+      "total_matching_posts": 52,
+      "unique_negative_accounts": 11,
+      "unique_accounts": 36,
+      "negative_accounts_score": 31,
+      "top_account_negative_posts": 2,
+      "full_capture": true,
+      "classified_posts": 45,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 45 matching posts paged (4 pages, recency, 25/page) until no next_token; 45 classified, 0 spam/dups dropped; X counts reports 52 for the ET day, +7 vs paged (13%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified)"
     }
   ]
 }
