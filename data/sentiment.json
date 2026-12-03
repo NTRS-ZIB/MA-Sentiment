@@ -1,6 +1,23 @@
 {
- "last_updated": "2026-12-02T21:01:02-05:00",
+ "last_updated": "2026-12-02T21:08:48-05:00",
  "scores": [
+  {
+   "date": "2026-02-03",
+   "negative_count": 250,
+   "positive_count": 67,
+   "neutral_count": 741,
+   "negative_score": 24,
+   "engagement_weighted_negative": 45.1,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 196,
+   "unique_accounts": 795,
+   "negative_accounts_score": 25,
+   "top_account_negative_posts": 8,
+   "full_capture": true,
+   "classified_posts": 1058,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1106 matching posts paged (99 pages, recency, 25/page) until no next_token; 1058 classified after dropping 48 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Feb 3 to 05:00Z Feb 4, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (09:00:00-09:01:38Z, 13:00:00-13:02:35Z, 14:00:00-14:06:19Z, 15:00:00-15:02:19Z, 18:00:00-18:01:43Z, 23:00:00-23:04:07Z, 00:00:00-00:02:58Z, 01:00:00-01:01:28Z, 03:00:00-03:03:20Z, 04:00:00-04:03:25Z); none returned further posts. run38 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~99 X reads. Driver: ASST sliding to ~$0.65 ahead of the 1:20 reverse split, Mike deleting ASST/RR posts and paper-trade accusations, BTC down to ~73-75k mocking his phone-call/Jane Street claims. Every post labelled by reading (keywords only flagged candidates)."
+  },
   {
    "date": "2026-02-04",
    "negative_count": 514,
