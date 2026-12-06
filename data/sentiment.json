@@ -2,21 +2,38 @@
  "last_updated": "2026-12-05T07:57:31-05:00",
  "scores": [
   {
+   "date": "2026-01-30",
+   "negative_count": 140,
+   "positive_count": 239,
+   "neutral_count": 610,
+   "negative_score": 14,
+   "engagement_weighted_negative": 10.7,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 118,
+   "unique_accounts": 743,
+   "negative_accounts_score": 16,
+   "top_account_negative_posts": 6,
+   "full_capture": true,
+   "classified_posts": 989,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1027 matching posts paged (95 pages, recency, 25/page) until no next_token; 989 classified after dropping 38 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 30 to 05:00Z Jan 31, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:05:45Z, 09:00:00-09:31:29Z, 12:00:00-12:09:38Z, 16:00:00-16:01:23Z, 21:00:00-21:06:13Z, 22:00:00-22:02:08Z, 02:00:00-02:04:28Z, 03:00:00-03:01:23Z); none returned further posts. run41 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~95 X reads. Driver: silver crash (SLV down ~16-30% intraday) the morning after a spaces debate with David Levenson over Mike's ~$20M silver short, so many congratulations/vindication replies; also Warsh Fed-chair nomination takes and mockery of Mike's BTC calls, deleted OPEN/RR posts and repeat con-man posters. WhatsApp/Telegram/airdrop promo spam accounts added to classify.py (this also dropped 8 GodStackCrypto airdrop-spam posts from Jan 31, republished at 1557 classified). Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-31",
    "negative_count": 296,
    "positive_count": 91,
-   "neutral_count": 1178,
+   "neutral_count": 1170,
    "negative_score": 19,
    "engagement_weighted_negative": 24.2,
    "total_matching_posts": null,
    "unique_negative_accounts": 254,
-   "unique_accounts": 1176,
+   "unique_accounts": 1174,
    "negative_accounts_score": 22,
    "top_account_negative_posts": 14,
    "full_capture": true,
-   "classified_posts": 1565,
+   "classified_posts": 1557,
    "partial_day": false,
-   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1621 matching posts paged (129 pages, recency, 25/page) until no next_token; 1565 classified after dropping 56 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 31 to 05:00Z Feb 1, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:06:55Z, 09:00:00-09:15:51Z, 12:00:00-12:26:04Z, 13:00:00-13:10:42Z, 15:00:00-15:01:29Z, 17:00:00-17:01:02Z, 18:00:00-18:01:19Z, 22:00:00-22:01:28Z, 04:00:00-04:01:02Z); none returned further posts. run40-41 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~129 X reads. Driver: BTC flush through 75k-78k on Saturday (Mike buying/relief/kombucha posts mocked), \"just got the call\" from \"most critical person in the ecosystem\" post pile-on, paper-trading/5-foot-2 con-man repeat posters, silver short victory-lap praise and criticism. Every post labelled by reading (keywords only flagged candidates)."
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1621 matching posts paged (129 pages, recency, 25/page) until no next_token; 1557 classified after dropping 64 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 31 to 05:00Z Feb 1, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:06:55Z, 09:00:00-09:15:51Z, 12:00:00-12:26:04Z, 13:00:00-13:10:42Z, 15:00:00-15:01:29Z, 17:00:00-17:01:02Z, 18:00:00-18:01:19Z, 22:00:00-22:01:28Z, 04:00:00-04:01:02Z); none returned further posts. run40-41 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~129 X reads. Driver: BTC flush through 75k-78k on Saturday (Mike buying/relief/kombucha posts mocked), \"just got the call\" from \"most critical person in the ecosystem\" post pile-on, paper-trading/5-foot-2 con-man repeat posters, silver short victory-lap praise and criticism. Every post labelled by reading (keywords only flagged candidates)."
   },
   {
    "date": "2026-02-01",
