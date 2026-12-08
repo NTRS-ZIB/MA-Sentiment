@@ -2,6 +2,23 @@
  "last_updated": "2026-12-07T07:57:52-05:00",
  "scores": [
   {
+   "date": "2026-01-27",
+   "negative_count": 399,
+   "positive_count": 149,
+   "neutral_count": 1114,
+   "negative_score": 24,
+   "engagement_weighted_negative": 28.1,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 340,
+   "unique_accounts": 1239,
+   "negative_accounts_score": 27,
+   "top_account_negative_posts": 8,
+   "full_capture": true,
+   "classified_posts": 1662,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1695 matching posts paged (137 pages, recency, 25/page) until no next_token; 1662 classified after dropping 33 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 27 to 05:00Z Jan 28, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:01:01Z, 12:00:00-12:02:44Z, 13:00:00-13:03:08Z, 18:00:00-18:02:07Z, 22:00:00-22:02:25Z, 04:00:00-04:04:35Z); none returned further posts. run43 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~137 X reads. Driver: Mike's 'dealers have too much inventory / no bid in physical silver' post as silver hit ~$117 drew a large pile-on (liar, deleted silver-short posts, short-and-desperate, con-man repeat posters); his 46-method BTC 'should be $172K' valuation was widely parodied; ASST holder anger (misled-on-share-count accusations, RS); offset by supportive replies to his OPEN stake increase to 800K shares, CIFR calls, AI/K-shaped economy post and an evening Spaces. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-28",
    "negative_count": 229,
    "positive_count": 193,
