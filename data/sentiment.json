@@ -2,6 +2,23 @@
  "last_updated": "2026-12-09T08:20:53-05:00",
  "scores": [
   {
+   "date": "2026-01-25",
+   "negative_count": 112,
+   "positive_count": 100,
+   "neutral_count": 738,
+   "negative_score": 12,
+   "engagement_weighted_negative": 12.7,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 103,
+   "unique_accounts": 687,
+   "negative_accounts_score": 15,
+   "top_account_negative_posts": 2,
+   "full_capture": true,
+   "classified_posts": 950,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1532 matching posts paged (117 pages, recency, 25/page) until no next_token; 950 classified after dropping 582 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 25 to 05:00Z Jan 26, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:13:25Z, 09:00:00-10:28:00Z, 12:00:00-12:56:47Z, 13:00:00-13:03:36Z, 14:00:00-14:03:25Z, 15:00:00-15:01:05Z, 00:00:00-00:01:24Z, 01:00:00-01:02:23Z, 02:00:00-02:01:18Z, 03:00:00-03:06:01Z); none returned further posts. run45 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~118 X reads. Driver: Mike's \"Bitcoin bottom is very close\" and \"bottoms never look good / not serious investors\" posts (bought at $1,500-$25K) drew mostly agreement plus \"you've said that for months\" and silver-short mockery (silver near $110), alongside his Bank of Japan yen-intervention joke, Bitcoin-mining grid-flexibility post, and Canada/China and ICE/Minnesota de-escalation takes; many recycled \"$12B IREN director says bottom very close\" promo posts and WhatsApp/Telegram spam were dropped as copypasta. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-26",
    "negative_count": 705,
    "positive_count": 157,
