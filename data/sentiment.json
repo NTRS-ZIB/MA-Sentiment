@@ -2,6 +2,23 @@
  "last_updated": "2026-12-09T08:20:53-05:00",
  "scores": [
   {
+   "date": "2026-01-24",
+   "negative_count": 37,
+   "positive_count": 42,
+   "neutral_count": 291,
+   "negative_score": 10,
+   "engagement_weighted_negative": 6.5,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 36,
+   "unique_accounts": 287,
+   "negative_accounts_score": 13,
+   "top_account_negative_posts": 2,
+   "full_capture": true,
+   "classified_posts": 370,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 686 matching posts paged (85 pages, recency, 25/page) until no next_token; 370 classified after dropping 316 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 24 to 05:00Z Jan 25, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:07:09Z, 09:00:00-09:01:55Z, 12:00:00-12:25:50Z, 13:00:00-13:19:19Z, 14:00:00-14:08:31Z, 15:00:00-15:01:19Z, 16:00:00-16:01:31Z, 19:00:00-19:06:25Z, 22:00:00-22:07:07Z, 23:00:00-23:01:12Z, 00:00:00-00:03:18Z, 01:00:00-01:04:17Z, 02:00:00-02:24:39Z, 04:00:00-04:10:07Z); none returned further posts. run45 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~85 X reads. Driver: Saturday: Mike's Wagyu/Harlan steak-dinner and \"rich\" posts drew lifestyle cheers plus \"cringe\" jabs, while his \"shorting $SLV in size\" disclosure (silver ~$100) drew short-squeeze, deleted-tweets and liquidation mockery alongside agreement; also Bitcoin buy-the-dip, ASST and NVO/HIMS threads. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-25",
    "negative_count": 112,
    "positive_count": 100,
