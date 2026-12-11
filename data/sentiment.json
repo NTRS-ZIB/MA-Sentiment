@@ -2,6 +2,23 @@
  "last_updated": "2026-12-10T07:57:20-05:00",
  "scores": [
   {
+   "date": "2026-01-22",
+   "negative_count": 71,
+   "positive_count": 53,
+   "neutral_count": 534,
+   "negative_score": 11,
+   "engagement_weighted_negative": 12.1,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 66,
+   "unique_accounts": 536,
+   "negative_accounts_score": 12,
+   "top_account_negative_posts": 4,
+   "full_capture": true,
+   "classified_posts": 658,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1215 matching posts paged (120 pages, recency, 25/page) until no next_token; 658 classified after dropping 557 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 22 to 05:00Z Jan 23, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:05:34Z, 09:00:00-09:07:43Z, 12:00:00-12:02:44Z, 13:00:00-13:01:16Z, 14:00:00-14:05:48Z, 15:00:00-15:02:06Z, 16:00:00-16:14:49Z, 18:00:00-18:01:28Z, 21:00:00-21:01:33Z, 23:00:00-23:01:35Z, 02:00:00-02:01:03Z, 04:00:00-04:03:06Z); none returned further posts. run46 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~120 X reads. BUSY: 1,215 posts paged; 658 classified after spam/copypasta removal. Drivers: Mike's 'so much f*cking money this year' and Bakkt 'fired up' posts, his BTC buying post, plus silver-short and deleted-post taunts. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-23",
    "negative_count": 61,
    "positive_count": 44,
