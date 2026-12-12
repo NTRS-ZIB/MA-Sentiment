@@ -2,6 +2,23 @@
  "last_updated": "2026-12-11T08:08:21-05:00",
  "scores": [
   {
+   "date": "2026-01-20",
+   "negative_count": 137,
+   "positive_count": 50,
+   "neutral_count": 768,
+   "negative_score": 14,
+   "engagement_weighted_negative": 13.2,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 121,
+   "unique_accounts": 716,
+   "negative_accounts_score": 17,
+   "top_account_negative_posts": 3,
+   "full_capture": true,
+   "classified_posts": 955,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 1218 matching posts paged (127 pages, recency, 25/page) until no next_token; 955 classified after dropping 263 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 20 to 05:00Z Jan 21, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (12:00:00-12:04:51Z, 13:00:00-13:08:13Z, 14:00:00-14:04:32Z, 15:00:00-15:01:25Z, 18:00:00-18:02:36Z, 19:00:00-19:04:01Z, 23:00:00-23:02:56Z, 00:00:00-00:03:49Z, 01:00:00-01:01:19Z, 03:00:00-03:04:26Z, 04:00:00-04:01:12Z); none returned further posts. run47 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~127 X reads. Busy day driven by the Greenland tariff selloff (Trump Davos rambling, Japan bond yields), Mike calling the close 'fake'/manipulated and deleted posts, Greenland condo and rapper/YoungBoy joke posts; 263 spam/dup posts dropped. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-21",
    "negative_count": 72,
    "positive_count": 57,
