@@ -1,6 +1,6 @@
 {
   "is_placeholder": false,
-  "note": "Daily closing prices (split-adjusted) from Yahoo Finance via yfinance, cross-checked against Nasdaq.com historical data; retrieved 2026-10-20, last updated 2026-12-17.",
+  "note": "Daily closing prices (split-adjusted) from Yahoo Finance via yfinance, cross-checked against Nasdaq.com historical data; retrieved 2026-10-20, last updated 2026-12-18.",
   "series": {
     "IREN": {
       "2022-01-03": 15.23,
@@ -1246,7 +1246,8 @@
       "2026-12-11": 12.06,
       "2026-12-14": 11.54,
       "2026-12-15": 11.84,
-      "2026-12-16": 12.29
+      "2026-12-16": 12.29,
+      "2026-12-17": 13.19
     },
     "CIFR": {
       "2022-01-03": 4.61,
@@ -2492,7 +2493,8 @@
       "2026-12-11": 6.62,
       "2026-12-14": 6.41,
       "2026-12-15": 6.28,
-      "2026-12-16": 6.59
+      "2026-12-16": 6.59,
+      "2026-12-17": 7.44
     }
   }
 }
