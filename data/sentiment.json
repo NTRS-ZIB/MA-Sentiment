@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19T08:00:58-05:00",
+ "last_updated": "2026-12-20T08:00:38-05:00",
  "scores": [
   {
    "date": "2026-01-07",
@@ -5882,6 +5882,23 @@
    "classified_posts": 21,
    "partial_day": false,
    "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 22 matching posts paged (4 pages, recency, 25/page) until no next_token; 21 classified after dropping 1 spam/dup; X counts reports 61 for the day, +39 vs paged (64%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 18 to 05:00Z Dec 19, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (4 pages: 19, 2, 1, then an empty last page). Hourly X counts compared with paged posts showed 39 missing (07:00Z -33, 16:00Z -1, 17:00Z -4, 23:00Z -1); re-paging the 07:00Z hour and the 16:00Z, 17:00Z and 23:00Z hours, plus a relevancy-sorted pass over the day, returned no further posts. Dropped 1 promo spam reply (impersonation-style 'mike Alfred expert' Facebook promo). Long posts read in full via note text. Mostly OPEN holders tagging Mike alongside OPEN leadership; negatives were insults ('straight up asshole'), mockery of his deleted account, criticism of his $60 IREN buy call, calling him a 'rubber stamp yes man' on IREN's board, contempt for paid subscriptions, and the daily BornVvillain IREN protest post. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
+   "date": "2026-12-19",
+   "negative_count": 3,
+   "positive_count": 1,
+   "neutral_count": 2,
+   "negative_score": 50,
+   "engagement_weighted_negative": 28.6,
+   "total_matching_posts": 20,
+   "unique_negative_accounts": 3,
+   "unique_accounts": 6,
+   "negative_accounts_score": 50,
+   "top_account_negative_posts": 1,
+   "full_capture": true,
+   "classified_posts": 6,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 6 matching posts paged (2 pages, recency, 25/page) until no next_token; 6 classified; X counts reports 20 for the day, +14 vs paged (70%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 19 to 05:00Z Dec 20, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (2 pages: 6, then an empty last page). Hourly X counts compared with paged posts showed 14 missing (22:00Z -3, 23:00Z -7, 00:00Z -1, 01:00Z -1, 02:00Z -1, 03:00Z -1); re-paging the 22:00Z-00:00Z and 00:00Z-04:00Z windows, plus a relevancy-sorted pass over the day (paged to the end), returned no further posts. 0 spam/dup dropped. Reply context read where needed (Finnish IREN/NBIS thread; OPEN price thread). Quiet Saturday: Mike posted a reminder for an upcoming Space, drawing a welcome-back reply; negatives were a lost-trust complaint about insiders being rewarded (Soluna thread), mockery of his $219/month subscription, and a Finnish post calling him a 'big red flag'. Every post labelled by reading (keywords only flagged candidates)."
   }
  ]
 }
