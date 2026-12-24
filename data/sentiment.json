@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-23T08:07:12-05:00",
+ "last_updated": "2026-12-24T08:03:07-05:00",
  "scores": [
   {
    "date": "2026-01-02",
@@ -6035,6 +6035,23 @@
    "classified_posts": 18,
    "partial_day": false,
    "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 19 matching posts paged (2 pages, recency, 25/page) until no next_token; 18 classified after dropping 1 spam/dup; matches X counts (19); Paged in one recency pass (05:00Z Dec 22 to 05:00Z Dec 23, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (2 pages: 19, then an empty last page); hourly X counts sum to 19, matching the 19 paged posts (gap 0). 1 automated AI-bot reply (@grok) dropped by the existing spam rule; 0 duplicates. Reply/quote context read where needed ('Top 3 worst Furus' thread; IREN cult-stock thread; subscription-launch post behind 'Okay Mike Alfred'; Cantor PT post behind 'team up with'). Negatives: 'Grifter Mike Alfred' deleted-tweets jab, 'Mike Alfred level of grifting', 'pumpers who used retail as exit liquidity', 'newest spin... deals have bite the dust', glad not to have listened to Mike (OPEN), mockery of his returns (-80% a year), corruption jab grouping him with Chamath and Tom Lee, a subscription-confidence/price complaint, 'anyone in their right mind team up with' Mike, the worst-Furus insult, and the daily BornVvillain IREN protest post. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
+   "date": "2026-12-23",
+   "negative_count": 9,
+   "positive_count": 2,
+   "neutral_count": 14,
+   "negative_score": 36,
+   "engagement_weighted_negative": 43.1,
+   "total_matching_posts": 25,
+   "unique_negative_accounts": 9,
+   "unique_accounts": 24,
+   "negative_accounts_score": 38,
+   "top_account_negative_posts": 1,
+   "full_capture": true,
+   "classified_posts": 25,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 25 matching posts paged (2 pages, recency, 25/page) until no next_token; 25 classified; matches X counts (25); Paged in one recency pass (05:00Z Dec 23 to 05:00Z Dec 24, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (2 pages: 25, then an empty last page); hourly X counts sum to 25, matching the 25 paged posts (gap 0). 0 spam/dup dropped. Reply/quote context read where needed (IREN article listing Mike as an independent director; content-theft/block thread behind 'typical Mike Alfred'; IREN share-grant thread behind '@mikealfred special'; Scott Melker 'worst show' thread; DonMailey's 'AllFraud' nickname for Mike; unfinished FBI reply). Negatives: 'Larper of the year' nomination, 'typical Mike Alfred' content-theft comparison, 'will blame the Grinch', subscription price/insider-leaks pitch, '@mikealfred special' on IREN self-enrichment, 'no Mike Alfred to pump them', 'You've had Mike Alfred on before' under a worst-show post, 'AllFraud' cherry-pick jab, and the daily BornVvillain IREN protest post. Positives: credit for sharing another account's work, and a thank-you for the year. Every post labelled by reading (keywords only flagged candidates)."
   }
  ]
 }
