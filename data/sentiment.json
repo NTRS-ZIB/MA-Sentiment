@@ -2,6 +2,23 @@
  "last_updated": "2026-12-24T08:03:07-05:00",
  "scores": [
   {
+   "date": "2026-01-01",
+   "negative_count": 45,
+   "positive_count": 58,
+   "neutral_count": 757,
+   "negative_score": 5,
+   "engagement_weighted_negative": 3.1,
+   "total_matching_posts": null,
+   "unique_negative_accounts": 40,
+   "unique_accounts": 651,
+   "negative_accounts_score": 6,
+   "top_account_negative_posts": 5,
+   "full_capture": true,
+   "classified_posts": 860,
+   "partial_day": false,
+   "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 943 matching posts paged (95 pages, recency, 25/page) until no next_token; 860 classified after dropping 83 spam/dup; no X count available (outside 7-day counts window); paged in UTC sub-windows covering the full ET day (05:00Z Jan 1 to 05:00Z Jan 2, EST): a 05:00-09:00Z night block, 09:00-12:00Z, then hourly windows; every window was paged until no next_token (zero-post pages that still carried a next_token were followed and returned nothing further). Windows whose oldest captured post was more than ~1 minute after the window start were re-paged from the window start to the oldest captured post as fresh windows (05:00:00-05:06:57Z, 13:00:00-13:08:10Z, 14:00:00-14:02:52Z, 15:00:00-15:01:24Z, 17:00:00-17:01:26Z, 18:00:00-18:01:54Z, 19:00:00-19:09:41Z, 01:00:00-01:04:29Z, 04:00:00-04:02:48Z); none returned further posts. run59-60 full capture with -from:796719216 (mikealfred_b impersonator) excluded; ~95 X reads. New Year\u2019s Day: Mike\u2019s posts on it feeling like a Sunday / not trusting the holiday pump, a mid-cap crypto rally, a repeated \u2019IREN director Mike Alfred says momentum is building\u2019 news repost, a late-night Spaces session and a parody account drew the volume. Every post labelled by reading (keywords only flagged candidates)."
+  },
+  {
    "date": "2026-01-02",
    "negative_count": 56,
    "positive_count": 60,
