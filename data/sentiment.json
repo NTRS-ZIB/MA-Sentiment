@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T08:05:11-05:00",
+  "last_updated": "2026-12-26T08:02:25-05:00",
   "scores": [
     {
       "date": "2026-01-01",
@@ -6086,6 +6086,23 @@
       "classified_posts": 54,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 59 matching posts paged (4 pages, recency, 25/page) until no next_token; 54 classified after dropping 5 spam/dup; X counts reports 63 for the day, +4 vs paged (6%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 24 to 05:00Z Dec 25, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (4 pages: 24, 22, 13, then an empty last page); 59 unique posts paged. Hourly X counts sum to 63, which is 4 more than the 59 paged posts (gap 4, about 6%); the shortfall is in hours 19Z (X 8 vs 6 paged), 22Z (6 vs 5) and 23Z (5 vs 4). Those three hours were re-paged as fresh windows until no next_token and returned no new posts, so the gap appears to be posts X counts includes that search did not return (cause not verified). 5 Larpersmagazine emoji replies dropped by the existing copypasta rule (same author, near-identical text 3+ times that day). Reply/quote context read where needed (worst-investor and larper-of-the-year threads; IREN board question; knockout meme video; burner quote of collapsed stock calls; Christmas $OPEN threads; subscriber-space replies). Negatives were led by the Larpers Magazine worst-investor / larper nominations and replies, subscription and disappearance complaints, IREN protest posts, and insults calling Mike a clown, fraud or risk. Every post labelled by reading (keywords only flagged candidates)."
+    },
+    {
+      "date": "2026-12-25",
+      "negative_count": 6,
+      "positive_count": 5,
+      "neutral_count": 21,
+      "negative_score": 19,
+      "engagement_weighted_negative": 15.0,
+      "total_matching_posts": 45,
+      "unique_negative_accounts": 6,
+      "unique_accounts": 31,
+      "negative_accounts_score": 19,
+      "top_account_negative_posts": 1,
+      "full_capture": true,
+      "classified_posts": 32,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 32 matching posts paged (3 pages, recency, 25/page) until no next_token; 32 classified; X counts reports 45 for the day, +13 vs paged (29%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 25 to 05:00Z Dec 26, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (3 pages: 17, 15, then an empty last page); 32 unique posts paged. Hourly X counts sum to 45, which is 13 more than the 32 paged posts (gap 13, about 29%); the shortfall is in hours 07Z (X 4 vs 3 paged), 08Z (4 vs 2), 22Z (15 vs 10), 00Z Dec 26 (5 vs 2) and 02Z Dec 26 (4 vs 2). Those hours were re-paged as fresh windows until no next_token and returned no new posts, and a relevancy-sorted pass over the day returned 19 posts, all already captured. The gap appears to be posts X counts includes that search did not return (cause not verified). 0 spam/dup dropped. Reply/quote context read where needed (Pappy Christmas thread, whose original Mike post is unavailable; $OPEN holiday greetings; KGInvests losing-calls post behind \"is that you\"; IREN board thread behind the Lucelex reply; Scaramucci friendship reply behind \"grifter\"; Tom Lee board thread behind \"replace Tom Lee\"). Negatives: shilling shitty stocks jab, \"grifter\" friendship jab, Chanos/pumped-stocks criticism, Tom Lee suckered/subscription jab, laughing \"is that you\" under collapsed calls, and the daily BornVvillain IREN protest post."
     }
   ]
 }
