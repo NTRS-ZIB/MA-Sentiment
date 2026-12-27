@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T08:02:25-05:00",
+  "last_updated": "2026-12-27T08:07:51-05:00",
   "scores": [
     {
       "date": "2026-01-01",
@@ -6103,6 +6103,23 @@
       "classified_posts": 32,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 32 matching posts paged (3 pages, recency, 25/page) until no next_token; 32 classified; X counts reports 45 for the day, +13 vs paged (29%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 25 to 05:00Z Dec 26, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (3 pages: 17, 15, then an empty last page); 32 unique posts paged. Hourly X counts sum to 45, which is 13 more than the 32 paged posts (gap 13, about 29%); the shortfall is in hours 07Z (X 4 vs 3 paged), 08Z (4 vs 2), 22Z (15 vs 10), 00Z Dec 26 (5 vs 2) and 02Z Dec 26 (4 vs 2). Those hours were re-paged as fresh windows until no next_token and returned no new posts, and a relevancy-sorted pass over the day returned 19 posts, all already captured. The gap appears to be posts X counts includes that search did not return (cause not verified). 0 spam/dup dropped. Reply/quote context read where needed (Pappy Christmas thread, whose original Mike post is unavailable; $OPEN holiday greetings; KGInvests losing-calls post behind \"is that you\"; IREN board thread behind the Lucelex reply; Scaramucci friendship reply behind \"grifter\"; Tom Lee board thread behind \"replace Tom Lee\"). Negatives: shilling shitty stocks jab, \"grifter\" friendship jab, Chanos/pumped-stocks criticism, Tom Lee suckered/subscription jab, laughing \"is that you\" under collapsed calls, and the daily BornVvillain IREN protest post."
+    },
+    {
+      "date": "2026-12-26",
+      "negative_count": 4,
+      "positive_count": 2,
+      "neutral_count": 6,
+      "negative_score": 33,
+      "engagement_weighted_negative": 27.3,
+      "total_matching_posts": 14,
+      "unique_negative_accounts": 3,
+      "unique_accounts": 9,
+      "negative_accounts_score": 33,
+      "top_account_negative_posts": 2,
+      "full_capture": true,
+      "classified_posts": 12,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 13 matching posts paged (2 pages, recency, 25/page) until no next_token; 12 classified after dropping 1 spam/dup; X counts reports 14 for the day, +1 vs paged (7%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 26 to 05:00Z Dec 27, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (2 pages: 13, then an empty last page); 13 unique posts paged. Hourly X counts sum to 14, which is 1 more than the 13 paged posts (gap 1, about 7%); the shortfall is in hour 18Z (X 5 vs 4 paged). That hour was re-paged as a fresh window until no next_token and returned no new posts, and a relevancy-sorted pass over the day returned the same 13 posts, all already captured. The gap appears to be posts X counts includes that search did not return (cause not verified). 1 automated Grok reply dropped by the existing spam rule. Reply context read where needed (alphaticaio thread behind \"You're Mike Alfred in making\"; Scaramucci Christmas reply behind the credibility and blocked insults; $OPEN shareholder thread behind the share-count posts; IREN compensation thread behind the tagged invitations). Negatives: two TheBagaweed insults (credibility theft, vulgar blocked jab), a paper-hands jab over the OPEN share decline, and \"You're Mike Alfred in making\" used as a pejorative. Every post labelled by reading (keywords only flagged candidates)."
     }
   ]
 }
