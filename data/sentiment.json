@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T08:07:51-05:00",
+  "last_updated": "2026-12-28T08:08:15-05:00",
   "scores": [
     {
       "date": "2026-01-01",
@@ -6120,6 +6120,23 @@
       "classified_posts": 12,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 13 matching posts paged (2 pages, recency, 25/page) until no next_token; 12 classified after dropping 1 spam/dup; X counts reports 14 for the day, +1 vs paged (7%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 26 to 05:00Z Dec 27, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (2 pages: 13, then an empty last page); 13 unique posts paged. Hourly X counts sum to 14, which is 1 more than the 13 paged posts (gap 1, about 7%); the shortfall is in hour 18Z (X 5 vs 4 paged). That hour was re-paged as a fresh window until no next_token and returned no new posts, and a relevancy-sorted pass over the day returned the same 13 posts, all already captured. The gap appears to be posts X counts includes that search did not return (cause not verified). 1 automated Grok reply dropped by the existing spam rule. Reply context read where needed (alphaticaio thread behind \"You're Mike Alfred in making\"; Scaramucci Christmas reply behind the credibility and blocked insults; $OPEN shareholder thread behind the share-count posts; IREN compensation thread behind the tagged invitations). Negatives: two TheBagaweed insults (credibility theft, vulgar blocked jab), a paper-hands jab over the OPEN share decline, and \"You're Mike Alfred in making\" used as a pejorative. Every post labelled by reading (keywords only flagged candidates)."
+    },
+    {
+      "date": "2026-12-27",
+      "negative_count": 3,
+      "positive_count": 0,
+      "neutral_count": 6,
+      "negative_score": 33,
+      "engagement_weighted_negative": 76.9,
+      "total_matching_posts": 9,
+      "unique_negative_accounts": 3,
+      "unique_accounts": 9,
+      "negative_accounts_score": 33,
+      "top_account_negative_posts": 1,
+      "full_capture": true,
+      "classified_posts": 9,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 9 matching posts paged (2 pages, recency, 25/page) until no next_token; 9 classified; matches X counts (9); Paged in one recency pass (05:00Z Dec 27 to 05:00Z Dec 28, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (2 pages: 9, then an empty last page); 9 unique posts paged. Hourly X counts sum to 9, matching the 9 paged posts (gap 0). 0 spam/dup dropped. Reply/quote context read where needed (CK_Cryptoklepto 13F tracker thread behind the replies; laughing GIF reply; Discord-promoter feud behind 'Focus on @mikealfred'; IREN compensation thread behind the tagged invitation). Negatives: CK_Cryptoklepto's paid-alpha / 13F scorekeeping post, dollar_mara saying Mike screwed over many and got paid well for it, and xT1T00's laughing GIF under that critique. Every post labelled by reading (keywords only flagged candidates)."
     }
   ]
 }
