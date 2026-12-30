@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T08:05:46-05:00",
+  "last_updated": "2026-12-30T08:26:06-05:00",
   "scores": [
     {
       "date": "2026-01-01",
@@ -6154,6 +6154,23 @@
       "classified_posts": 67,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 67 matching posts paged (4 pages, recency, 25/page) until no next_token; 67 classified; matches X counts (67); Paged in one recency pass (05:00Z Dec 28 to 05:00Z Dec 29, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (4 pages: 25, 25, 17, then an empty last page); 67 unique posts paged. Hourly X counts sum to 67, matching the 67 paged posts (gap 0). 0 spam/dup dropped. Reply/quote context read where needed (satoxis 'little birdie' CIFR thread; kashyap IREN deleted-tweets post; Galaxy Helios larping replies; coffee-kiosk photo under the sarcastic 'Great info' reply; OPEN/retail thread; IREN protest post). Negatives were led by the satoxis birdie thread (fraud, con artist, prison, pump artist, larping, deleted calls) plus kashyap's deleted-IREN-tweets post and replies calling Mike uninformed or a grifter. Every post labelled by reading (keywords only flagged candidates)."
+    },
+    {
+      "date": "2026-12-29",
+      "negative_count": 14,
+      "positive_count": 2,
+      "neutral_count": 15,
+      "negative_score": 45,
+      "engagement_weighted_negative": 76.4,
+      "total_matching_posts": 35,
+      "unique_negative_accounts": 13,
+      "unique_accounts": 26,
+      "negative_accounts_score": 50,
+      "top_account_negative_posts": 2,
+      "full_capture": true,
+      "classified_posts": 31,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 34 matching posts paged (3 pages, recency, 25/page) until no next_token; 31 classified after dropping 3 spam/dup; X counts reports 35 for the day, +1 vs paged (3%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 29 to 05:00Z Dec 30, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (3 pages: 25, 9, then an empty last page); 34 unique posts paged. Hourly X counts sum to 35, gap 1 vs the 34 paged posts. 3 spam/dup dropped (EricJaniko84667 posted the same 'Mike Alfred should permanently step away from public life' reply 3 times). Reply/quote context read where needed (satoxis little-birdie CIFR thread; kashyap IREN publicity-machine post; Alucard clip quoting criticism of putting Mike on the IREN board; DowTradingRoom reply to a bagholder/overhead-supply post). Every post labelled by reading (keywords only flagged candidates)."
     }
   ]
 }
