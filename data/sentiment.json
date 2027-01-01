@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T08:13:09-05:00",
+  "last_updated": "2027-01-01T08:26:35-05:00",
   "scores": [
     {
       "date": "2026-01-01",
@@ -6188,6 +6188,23 @@
       "classified_posts": 38,
       "partial_day": false,
       "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 40 matching posts paged (4 pages, recency, 25/page) until no next_token; 38 classified after dropping 2 spam/dup; X counts reports 69 for the day, +29 vs paged (42%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 30 to 05:00Z Dec 31, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (4 pages: 11, 12, 17, then an empty last page); 40 unique posts paged. Hourly X counts sum to 69, which is 29 more than the 40 paged posts (gap 29, about 42%); the shortfall is in hours 23Z (X 25 vs 12 paged), 00Z Dec 31 (9 vs 4), 01Z Dec 31 (11 vs 2) and 02Z Dec 31 (3 vs 1). Those hours were re-paged as fresh windows until no next_token and returned no new posts, and a relevancy-sorted pass over the day returned 14 posts, all already captured. The gap appears to be posts X counts includes that search did not return (cause not verified). 2 spam/dup dropped (automated Grok replies). Reply/quote context read where needed (colin_gladman IREN post behind Fishmonger's agreement; DowTradingRoom portfolio reply behind 'inverse the scammer'; KyleAdamsStocks subscription-research thread behind the sarcastic recommendation; Larpers worst-investor poll image; divineaction82 board-removal thread; buccocapital AI-takes post behind the blocked-everyone reply). Every post labelled by reading (keywords only flagged candidates)."
+    },
+    {
+      "date": "2026-12-31",
+      "negative_count": 23,
+      "positive_count": 5,
+      "neutral_count": 22,
+      "negative_score": 46,
+      "engagement_weighted_negative": 72.4,
+      "total_matching_posts": 55,
+      "unique_negative_accounts": 20,
+      "unique_accounts": 39,
+      "negative_accounts_score": 51,
+      "top_account_negative_posts": 3,
+      "full_capture": true,
+      "classified_posts": 50,
+      "partial_day": false,
+      "notes": "Labelled by reading each post (sentiment toward Mike Alfred personally). Full capture: all 50 matching posts paged (4 pages, recency, 25/page) until no next_token; 50 classified; X counts reports 55 for the day, +5 vs paged (9%) (X counts includes posts that search paging did not return, e.g. since-deleted posts or protected/suspended accounts; cause not verified); Paged in one recency pass (05:00Z Dec 31 to 05:00Z Jan 1, EST) with query ((\"Mike Alfred\" OR @mikealfred) -from:mikealfred -is:retweet) until no next_token (4 pages: 25, 21, 4, then an empty last page); 50 unique posts paged. Hourly X counts sum to 55, which is 5 more than the 50 paged posts (gap 5, about 9%); the shortfall is in hours 05Z (X 1 vs 0 paged), 11Z (1 vs 0), 13Z (2 vs 1), 17Z (5 vs 4) and 20Z (3 vs 2). Those hours were re-paged as fresh windows until no next_token and returned no new posts, and a relevancy-sorted pass over the day returned 29 posts across 3 pages, all already captured. The gap appears to be posts X counts includes that search did not return (cause not verified). 0 spam/dup dropped. Reply/quote context read where needed (Larpers Worst Investor awards and final-results images; ray_bon_ LARP dungeon video; divineaction82 board-removal thread behind 'True that'; satoxis little-birdie CIFR thread; RudyHavenstein CNBC-guest post; MarshallCSmith praise thread; TheSamsPodcast tribute). Every post labelled by reading (keywords only flagged candidates)."
     }
   ]
 }
